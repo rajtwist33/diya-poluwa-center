@@ -6,7 +6,7 @@ export default function Hero() {
     <div className="rise">
       <p lang="ne" className="font-extrabold text-turmeric leading-[1.3] text-[clamp(2.8rem,7vw,5.5rem)]">दिया पोलवा सेन्टर</p>
       <h1 className="text-3xl md:text-4xl font-extrabold">Welcome to Diya Poluwa Center</h1>
-      <p className="my-5 text-xl text-cream/75 max-w-lg">Pork khaja made to order at our bamboo shop in Jamatoki, Katahari.</p>
+      <p className="my-5 text-xl text-cream/75 max-w-lg">Pork khaja made to order at our bamboo shop in Jamtoki, Katahari.</p>
       <div className="flex flex-wrap gap-3"><a className="btn" href={`tel:${info.phone}`}><Phone size={18}/>Call to order</a><a className="btn !bg-transparent !text-cream border border-cream/40" href="#menu">Explore our menu</a></div>
       <div className="flex flex-wrap gap-6 mt-8 text-base"><span className="flex gap-2"><Clock className="text-turmeric"/>{info.hours}</span><a className="flex gap-2 underline" href={info.mapsUrl}><MapPin className="text-turmeric"/>Get directions</a></div>
     </div>

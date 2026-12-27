@@ -5,8 +5,8 @@ const why = [[Utensils,'Khaja made to order'],[Leaf,'Pork, chicken and fish'],[C
 export default function About() {
   return <>
     <section id="about" className="wrap py-20 grid md:grid-cols-2 gap-10 items-center reveal">
-      <div><h2>A local pork stop in Jamatoki</h2>
-        <p>Diya Poluwa Center, listed on Google Maps as {info.listingName}, is at Katahari-1, Jamatoki. Khaja is prepared to your order.</p>
+      <div><h2>A local pork stop in Jamtoki</h2>
+        <p>Diya Poluwa Center, listed on Google Maps as {info.listingName}, is at Katahari-1, Jamtoki. Khaja is prepared to your order.</p>
         <p className="mt-4">Call ahead to ask what is fresh today.</p>
         <div className="flex items-center gap-4 mt-6"><Photo src="/images/owner.jpg" alt="Proprietor" className="w-20 h-24 rounded-lg"/><p lang="ne">प्रो. {info.owner}</p></div></div>
       <Photo src={info.aboutImage} alt="Our restaurant" className="w-full h-96 rounded-t-full" />
